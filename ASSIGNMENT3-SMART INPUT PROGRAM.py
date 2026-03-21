@@ -1,3 +1,9 @@
+'''
+Assignment Number (12th Feb 2026)
+Assignment Name : Smart Input Program
+Description : Take user input and categorize age.
+'''
+
 name = input("Enter your name: ")
 age = int(input("Enter your age: "))
 hobby = input("Enter your hobby: ")

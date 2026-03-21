@@ -1,3 +1,9 @@
+'''
+Assignment Number (20th Feb 2026)
+Assignment Name : NumPy Speed Test
+Description : Compare execution time of list vs NumPy.
+'''
+
 import numpy as np
 import time
 size = 1000000

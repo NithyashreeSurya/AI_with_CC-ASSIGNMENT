@@ -1,3 +1,9 @@
+'''
+Assignment Number (17th Feb 2026)
+Assignment Name : Logic Builder
+Description : Print numbers 1-50 using FizzBuzz logic.
+'''
+
 def fizzbuzz():
     fizz = 0
     buzz = 0

@@ -1,9 +1,15 @@
+'''
+Assignment Number (19th Feb 2026)
+Assignment Name : Student Data Manager
+Description : Store student data and calculate results.
+'''
+
 students = {
-    "Ashith": 86,
-    "Rahul": 95,
-    "Meena": 78,
-    "Abhi": 88,
-    "Kira": 94
+    "Arjun": 86,
+    "Sanya": 95,
+    "Rohan": 78,
+    "Ishaan": 88,
+    "Ananya": 94
 }
 topper = max(students, key=students.get)
 average = sum(students.values()) / len(students)

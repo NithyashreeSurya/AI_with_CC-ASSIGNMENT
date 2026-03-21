@@ -1,0 +1,21 @@
+FEATURES USED:
+
+Content Features:
+- Spam keywords (free, urgent, win)
+- Excess punctuation (!!!, ALL CAPS)
+- Suspicious links or mismatched URLs
+
+Behavioral Features:
+- Sender reputation (bulk emails)
+- Email authentication (SPF, DKIM, DMARC)
+- Unusual sending time (e.g., 3 AM bursts)
+
+POSSIBLE ERRORS:
+1. False Positive → Normal email marked as spam
+2. False Negative → Spam email enters inbox
+3. Overfitting → Model fails on new spam patterns
+
+SYSTEM DESIGN:
+1. Fast Filter → Check blacklist
+2. ML Model → Naive Bayes / SVM / BERT
+3. Final Score → If probability > 0.9 → Spam

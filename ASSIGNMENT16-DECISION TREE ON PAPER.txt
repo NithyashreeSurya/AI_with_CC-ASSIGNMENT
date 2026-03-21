@@ -1,0 +1,36 @@
+  Assignment (12/03/2026) 
+  Assignment Name : Decision Tree on Paper 
+  Description : Draw a decision tree predicting whether you should play outside.
+  
+  
+  A decision tree helps in making decisions based on conditions. Here we predict whether to play outside or not depending on weather conditions.
+  
+                 Weather?
+               /    |     \
+            Sunny  Rainy  Cloudy
+             /                \
+      Humidity?           Play Yes
+        /     \
+     High     Normal
+      |         |
+   Play No   Play Yes
+   
+
+     Rainy → Windy?
+        /     \
+     Strong   Weak
+       |        |
+    Play No   Play Yes
+
+
+Explanation
+The root node is the weather condition (Sunny or Rainy).
+If the weather is Sunny, we check humidity:
+High → Do not play
+Normal → Play
+If the weather is Rainy, we check wind:
+Windy → Do not play
+Not windy → Play
+
+Conclusion
+The decision tree clearly shows how decisions are made step by step using conditions, helping us decide whether to play outside or not.

@@ -1,0 +1,18 @@
+Assignment (07/03/2026)
+
+Assignment Name : KNN in Real Life
+Description : Explain Netflix-like recommendations using KNN and create a small similarity example.
+
+KNN Recommendation System (Netflix Example):
+KNN finds users with similar preferences and recommends content based on their choices.
+
+Target User: User1
+Liked Genres: ['Action', 'SciFi']
+
+Similarity Scores:
+User2 -> 1
+User3 -> 0
+User4 -> 2
+
+Most Similar User: User4
+Recommended Genres: ['Action', 'SciFi', 'Adventure']
