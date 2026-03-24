@@ -6,11 +6,7 @@ Dataset Name: studentdataset.csv
 '''
 
 import pandas as pd
-
-# Load dataset
 data = pd.read_csv(r"C:\Users\nithy\OneDrive\Documents\AI_with_CC\ASSIGNMENT8-DATA DOCTOR\studentdataset.csv")
-
-# Display top 5 rows
 print("Top 5 rows of the dataset:")
 print(data.head())
 
@@ -24,6 +20,7 @@ print(numeric_cols.idxmax(axis=1))
 # Count missing values
 print("\nMissing values in each column:")
 print(data.isnull().sum())
+
 
 '''
 Insights from the dataset

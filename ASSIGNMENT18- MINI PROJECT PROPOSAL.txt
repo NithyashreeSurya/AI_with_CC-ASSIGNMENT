@@ -1,0 +1,51 @@
+Assignment (19/03/2026)
+Assignment Name : Mini Project Proposal
+Description : Submit a 1-page proposal with problem, dataset, algorithm, expected output.
+
+
+Project Proposal: Student Performance Prediction
+1. Problem Statement
+
+Many students struggle to understand how their study habits affect their academic performance. Teachers also find it difficult to identify students who may need extra support early on.
+This project aims to predict student exam scores based on simple factors like study time, attendance, and previous marks.
+
+2. Dataset  
+| Student_ID | Study_Hours | Attendance (%) | Previous_Score | Final_Score |
+| ---------- | ----------- | -------------- | -------------- | ----------- |
+| 1          | 2           | 60             | 50             | 55          |
+| 2          | 4           | 70             | 65             | 68          |
+| 3          | 6           | 80             | 70             | 75          |
+| 4          | 1           | 50             | 40             | 45          |
+| 5          | 5           | 85             | 75             | 80          |
+| 6          | 3           | 65             | 60             | 63          |
+| 7          | 7           | 90             | 85             | 88          |
+| 8          | 2           | 55             | 50             | 52          |
+
+
+3. Algorithm
+
+We will use Linear Regression because:
+
+It is simple and easy to understand
+Works well for predicting numerical values
+Good for beginners
+
+Steps:
+
+Load dataset
+Split into training and testing data
+Train Linear Regression model
+Predict final scores
+Evaluate accuracy
+
+
+4. Expected Output
+Predicted final exam scores for students
+Graph showing relation between study hours and marks
+Insights like:
+More study hours → higher scores
+Better attendance → improved performance
+
+Example output:
+
+Predicted Score for a student with 4 study hours & 70% attendance = ~67 marks

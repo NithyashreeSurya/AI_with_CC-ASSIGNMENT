@@ -1,0 +1,84 @@
+Assignment (20/03/2026)
+Assignment Name : Text Challenges
+Description : Collect 20 messy sentences and identify slang, emojis, typos; explain preprocessing needed.
+
+
+1. "omg i cant even rn 💀💀"
+   Slang: omg, rn; Emoji: skull; Typo: cant
+   Preprocessing: Convert slang into formal words and correct the contraction “can’t.” Remove or translate emojis into text meaning.
+
+2. "That movie was mid tbh frfr."
+   Slang: mid, tbh, frfr
+   Preprocessing: Replace slang with proper words to make the sentence meaningful and formal.
+
+3. "The restarant was greaaaaat!!!!"
+   Typo: restarant; Elongation; punctuation
+   Preprocessing: Correct spelling errors and reduce repeated letters to normal form while removing extra punctuation.
+
+4. "no cap that pizza slaps 🍕🔥"
+   Slang; Emoji
+   Preprocessing: Convert slang into its actual meaning and remove or interpret emojis based on sentiment.
+
+5. "C u @ 8pm l8r?"
+   Slang/short forms
+   Preprocessing: Expand abbreviations into complete words to form a proper sentence.
+
+6. "I h8 waitng in line... 🙄"
+   Slang; Typo; Emoji
+   Preprocessing: Decode alphanumeric slang into words and fix spelling mistakes while removing emojis.
+
+7. "wuts poppin fam??"
+   Slang words
+   Preprocessing: Normalize informal language into standard English for better understanding.
+
+8. "HE IS SOO EXTRA NOOOO 😭😭"
+   Caps; elongation; emoji
+   Preprocessing: Convert text to lowercase and reduce repeated letters while handling emoji meaning.
+
+9. "Its a mood. #vibe #friday"
+   Typo; hashtags
+   Preprocessing: Correct grammar and process hashtags by removing or converting them into words.
+
+10. "get 10% off @ [https://sale.com](https://sale.com) !!!"
+    URL; symbols
+    Preprocessing: Remove URLs and unnecessary symbols to clean the sentence.
+
+11. "brb need 2 grab food 😋"
+    Slang; number; emoji
+    Preprocessing: Expand abbreviations and convert numbers into words while removing emojis.
+
+12. "idk why this is happenng"
+    Slang; typo
+    Preprocessing: Replace slang with full form and correct spelling errors.
+
+13. "sheeeeeesh that was crazy 🔥"
+    Elongation; emoji
+    Preprocessing: Normalize repeated characters and remove emojis.
+
+14. "lemme kno asap!!"
+    Slang words
+    Preprocessing: Expand informal words into proper English and clean punctuation.
+
+15. "y r ppl so rude online??"
+    Slang
+    Preprocessing: Convert abbreviations into full words to improve clarity.
+
+16. "gud n8 sweet dreamz"
+    Slang/typos
+    Preprocessing: Correct spelling and normalize informal words into standard English.
+
+17. "this app is sooo laggy ughh"
+    Elongation
+    Preprocessing: Reduce repeated characters to their standard form.
+
+18. "LOL i cant stop laughing 😂"
+    Slang; emoji; typo
+    Preprocessing: Expand slang, correct contraction, and remove emojis.
+
+19. "bday party was littt 🎉"
+    Slang; elongation; emoji
+    Preprocessing: Normalize slang and reduce repeated letters while removing emojis.
+
+20. "plzzzz reply fasttt"
+    Elongation
+    Preprocessing: Reduce repeated characters to form correct words.

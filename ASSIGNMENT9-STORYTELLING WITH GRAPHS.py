@@ -5,14 +5,9 @@ Description : Create bar chart, pie chart, histogram and write a short data stor
 
 import matplotlib.pyplot as plt
 import seaborn as sns
-
-# Sample data
 categories = ['Apples', 'Bananas', 'Cherries', 'Dates']
 sales = [150, 200, 100, 80]
-
 ages = [22, 25, 30, 35, 40, 22, 25, 28, 30, 32, 35, 37, 40, 42, 45]
-
-# Set a nicer style
 sns.set_style("whitegrid")
 
 # ----- BAR CHART -----
@@ -42,6 +37,7 @@ plt.title('Age Distribution of Customers', fontsize=16, fontweight='bold')
 plt.xlabel('Age', fontsize=12)
 plt.ylabel('Frequency', fontsize=12)
 plt.show()
+
 
 '''
 Data Story: Fruit Sales and Customer Ages
