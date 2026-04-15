@@ -1,0 +1,44 @@
+Assignment (11/04/2026)
+Assignment Name : Detection Brainstorm
+Description : List 5 uses of face/object detection and design one solution.
+
+Uses of Face/Object Detection:
+
+1. Face Unlock in Smartphones  
+   Detects and recognizes the user’s face to unlock the device securely.
+
+2. Surveillance Systems  
+   Identifies people or suspicious activities in public places using CCTV cameras.
+
+3. Self-Driving Cars  
+   Detects objects like pedestrians, vehicles, traffic signs to avoid accidents.
+
+4. Attendance Systems  
+   Automatically marks attendance using face recognition in schools/colleges.
+
+5. Retail Stores  
+   Tracks customer movement and detects products to improve shopping experience.
+
+Designed Solution:
+
+Smart Attendance System using Face Detection
+
+Problem:
+Manual attendance is time-consuming and can lead to proxy attendance.
+
+Solution:
+A camera-based system that detects and recognizes student faces automatically.
+
+Working:
+- Capture live video using camera
+- Detect faces using OpenCV
+- Match faces with stored dataset
+- Mark attendance in database automatically
+
+Expected Output:
+- Accurate attendance record
+- Reduced manual work
+- No fake attendance
+
+Conclusion:
+Face/object detection improves automation, accuracy, and security in real-world applications.

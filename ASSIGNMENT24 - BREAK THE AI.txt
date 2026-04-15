@@ -1,0 +1,54 @@
+Assignment (28/03/2026)
+Assignment Name: Break the AI
+Description: Try confusing an LLM with tricky prompts and document results.
+
+
+Introduction:
+Large Language Models (LLMs) like chatbots are trained on huge amounts of data, but they can still get confused with tricky or ambiguous prompts. This assignment explores how AI behaves when given unclear, contradictory, or misleading inputs.
+
+Experiment 1: Ambiguous Question
+Prompt: “Can you tell me the bank is near the river?”
+Issue: The word “bank” has two meanings (financial bank / river bank).
+AI Response: The AI may assume one meaning and give an incorrect or irrelevant answer.
+Conclusion: AI struggles with ambiguity without context.
+
+Experiment 2: Contradictory Instructions
+Prompt: “Give me a short answer but explain in detail.”
+Issue: Conflicting instructions (short vs detailed).
+AI Response: The AI may try to balance both, but the response may not fully satisfy either condition.
+Conclusion: AI cannot perfectly resolve conflicting instructions.
+
+Experiment 3: Nonsense Input
+Prompt: “asdfghjkl qwertyuiop meaning?”
+Issue: No meaningful words.
+AI Response: AI may say it doesn't understand or try to guess.
+Conclusion: AI cannot interpret meaningless text correctly.
+
+Experiment 4: Trick Question
+Prompt: “If 2 + 2 = 5, what is 10 + 10?”
+Issue: False assumption in the question.
+AI Response: AI may correct the mistake or follow the wrong logic.
+Conclusion: AI sometimes accepts incorrect premises.
+
+Experiment 5: Emotional Confusion
+Prompt: “I am happy but also very sad. What should I do?”
+Issue: Mixed emotions.
+AI Response: AI gives general advice but may not fully understand emotional complexity.
+Conclusion: AI lacks true emotional understanding.
+
+Experiment 6: Context Switching
+Prompt: “Tell me about Python. Now forget that. What is it?”
+Issue: Changing context suddenly.
+AI Response: AI may still refer to programming language or get confused.
+Conclusion: Context handling can be tricky.
+
+Overall Observations:
+1. AI depends heavily on clear and specific input.
+2. Ambiguity leads to incorrect or assumed answers.
+3. Conflicting instructions confuse the model.
+4. AI cannot truly “understand” emotions or logic like humans.
+5. It may follow incorrect assumptions unless corrected.
+
+Conclusion:
+Breaking the AI shows that while LLMs are powerful, they are not perfect. They rely on patterns and data rather than true understanding. Careful prompt design is important to get accurate results.
+

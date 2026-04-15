@@ -1,0 +1,60 @@
+Assignment (30/03/2026)
+Assignment Name: Prompt Engineer
+Description: Write prompts for resume, business idea, study plan and compare weak vs strong prompts.
+
+Introduction:
+Prompt engineering is the process of writing clear and effective instructions to get the best output from an AI model. A well-written prompt gives accurate and useful results, while a weak prompt leads to vague or incorrect answers.
+
+1. Resume Prompt
+
+Weak Prompt:
+“Write a resume.”
+
+Strong Prompt:
+“Create a professional resume for a Computer Science student named Akshitha with skills in Python, Machine Learning, and Data Analysis. Include sections for education, skills, projects, and achievements.”
+
+Result Difference:
+The weak prompt gives a generic resume, while the strong prompt produces a detailed and personalized resume.
+
+2. Business Idea Prompt
+
+Weak Prompt:
+“Give me a business idea.”
+
+Strong Prompt:
+“Suggest a unique low-investment business idea for a college student in India, focused on online services, with target audience, cost estimate, and profit potential.”
+
+Result Difference:
+The weak prompt gives random ideas, while the strong prompt gives structured and practical ideas.
+
+3. Study Plan Prompt
+
+Weak Prompt:
+“Make a study plan.”
+
+Strong Prompt:
+“Create a 7-day study plan for a student preparing for exams, covering 3 subjects (Math, Science, English), with daily time slots, revision time, and practice tests.”
+
+Result Difference:
+The weak prompt gives a general plan, while the strong prompt gives a clear timetable.
+
+
+4. General Knowledge Prompt
+
+Weak Prompt:
+“Explain AI.”
+
+Strong Prompt:
+“Explain Artificial Intelligence in simple terms for beginners with real-life examples and key applications.”
+
+Result Difference:
+The strong prompt gives easy-to-understand explanations, unlike the weak one.
+
+Key Differences Between Weak and Strong Prompts:
+1. Weak prompts are vague; strong prompts are specific.
+2. Weak prompts give general answers; strong prompts give detailed results.
+3. Strong prompts include context, requirements, and format.
+4. Clear instructions improve output quality.
+
+Conclusion:
+Prompt engineering is important to get accurate and meaningful responses from AI. By writing clear, specific, and detailed prompts, we can improve the performance of AI systems and get better results.
