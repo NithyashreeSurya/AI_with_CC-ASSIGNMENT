@@ -5,12 +5,26 @@ Description : Perform K-Means clustering on a mall dataset and describe customer
 '''
 
 import pandas as pd
+import os
+import warnings
+from pathlib import Path
+
+os.environ["LOKY_MAX_CPU_COUNT"] = "1"
+warnings.filterwarnings(
+    "ignore",
+    message="Could not find the number of physical cores.*",
+    category=UserWarning,
+)
+
 from sklearn.cluster import KMeans
-data = pd.read_csv(r"C:\Users\nithy\OneDrive\Documents\AI_with_CC\ASSIGNMENT16-CUSTOMER SEGMENTATION\Mall_Customers.csv")
+
+csv_path = Path(__file__).with_name("Mall_Customers.csv")
+data = pd.read_csv(csv_path)
+
 print("Top 5 Rows:")
 print(data.head())
 X = data[['Annual Income (k$)', 'Spending Score (1-100)']]
-kmeans = KMeans(n_clusters=5, random_state=42)
+kmeans = KMeans(n_clusters=5, random_state=42, n_init=10)
 data['Cluster'] = kmeans.fit_predict(X)
 print("\nClustered Data:")
 print(data.head())

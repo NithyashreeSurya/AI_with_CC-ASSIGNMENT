@@ -1,32 +1,45 @@
 # NLP Mini Project - Smart Keyword Extractor
 
-## 📌 Description
-This project extracts important keywords from a given text using Natural Language Processing techniques.
+## Description
 
-## ⚙️ Technologies Used
+This project extracts important keywords from a given text using basic Natural
+Language Processing techniques.
+
+## Technologies Used
+
 - Python
-- Streamlit (UI)
-- Scikit-learn (TF-IDF)
-- NLTK (Text preprocessing)
+- Streamlit
+- Scikit-learn
 
-## 🚀 Features
+## Features
+
 - Extracts top keywords from text
-- Removes stopwords
-- Uses TF-IDF scoring
-- Interactive web interface
+- Removes punctuation and common stop words
+- Uses TF-IDF scoring for multi-sentence input
+- Provides a simple interactive web interface
 
-## ▶️ How to Run
+## How to Run
 
 1. Install dependencies:
-   pip install -r requirements.txt
+
+   ```powershell
+   py -m pip install -r requirements.txt
+   ```
 
 2. Run the app:
-   streamlit run app.py
 
-## 🧠 Method Used
-- Text preprocessing (lowercase, remove punctuation, stopwords)
-- TF-IDF Vectorization
-- Keyword ranking based on scores
+   ```powershell
+   py -m streamlit run app.py
+   ```
 
-## 📌 Output
-Displays top keywords based on importance.
+## Method Used
+
+- Convert text to lowercase
+- Remove punctuation
+- Remove stop words
+- Rank keywords using word frequency or TF-IDF scores
+
+## Output
+
+The app displays the top keywords, basic word counts, a cleaned text preview,
+and the most frequent useful words.
